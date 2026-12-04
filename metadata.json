@@ -1,0 +1,6 @@
+{
+  "name": "Pathcraft — AI Career OS",
+  "description": "Personal AI career companion guiding students step-by-step from Class 10 career discovery and skill roadmaps to portfolio projects, hackathons, and internships.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
